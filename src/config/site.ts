@@ -16,7 +16,13 @@ export interface TestimonialItem {
   role?: string;
 }
 
-const rawCheckoutUrl = process.env.NEXT_PUBLIC_CHECKOUT_URL?.trim() || "";
+const DEFAULT_CHECKOUT_URL = "https://pay.hubla.com.br/yJNOLgWqqYjWNeFsLEHR";
+
+const rawCheckoutUrl = (process.env.NEXT_PUBLIC_CHECKOUT_URL ?? "")
+  .trim()
+  .replace(/^["']|["']$/g, "");
+
+const resolvedCheckoutUrl = rawCheckoutUrl || DEFAULT_CHECKOUT_URL;
 
 // Para ativar a secao de prova social assim que receber os primeiros relatos reais e autorizados,
 // adicione itens neste array (enquanto estiver vazio, a secao permanece oculta sem deixar espaco vazio):
@@ -44,8 +50,8 @@ export const siteConfig = {
   installmentsCount: 11,
   installmentsValue: "R$ 5,08",
   installmentsLabel: "11x de R$ 5,08*",
-  checkoutUrl: rawCheckoutUrl || "#oferta",
-  isExternalCheckout: Boolean(rawCheckoutUrl),
+  checkoutUrl: resolvedCheckoutUrl,
+  isExternalCheckout: resolvedCheckoutUrl.startsWith("http"),
   metaPixelId: process.env.NEXT_PUBLIC_META_PIXEL_ID?.trim() || "",
   googleTagId: process.env.NEXT_PUBLIC_GOOGLE_TAG_ID?.trim() || "",
   googleAdsCheckoutLabel:
