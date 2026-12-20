@@ -42,14 +42,14 @@ export function Footer() {
           >
             Política de Privacidade
           </Link>
-          <span aria-hidden="true">•</span>
+          <span className="hidden sm:inline" aria-hidden="true">•</span>
           <Link
             href="/termos"
             className="underline-offset-4 transition-colors hover:text-caramel-light hover:underline"
           >
             Termos de Uso
           </Link>
-          <span aria-hidden="true">•</span>
+          <span className="hidden sm:inline" aria-hidden="true">•</span>
           <a
             href={`mailto:${siteConfig.contactEmail}`}
             className="underline-offset-4 transition-colors hover:text-caramel-light hover:underline"
