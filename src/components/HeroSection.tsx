@@ -66,14 +66,6 @@ export function HeroSection() {
                 label="Quero atrair novos clientes"
               />
 
-              <p className="text-xs font-semibold text-caramel-light sm:text-sm">
-                <span className="hidden lg:inline">
-                  {siteConfig.priceFormatted} pagamento único •{" "}
-                </span>
-                Acesso imediato no e-mail • Garantia incondicional de{" "}
-                {siteConfig.guaranteeDays} dias
-              </p>
-
               <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-xs font-medium text-sand/80 lg:justify-start">
                 <span className="inline-flex items-center gap-1.5">
                   <FileText
