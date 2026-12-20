@@ -1,5 +1,5 @@
 // Configuracao central da Landing Page.
-// Edite facilmente o nome da marca, parcelamento, checkout, depoimentos reais e IDs de rastreamento
+// Edite facilmente o nome da marca, preco, checkout, depoimentos reais e IDs de rastreamento
 // ou defina as variaveis NEXT_PUBLIC_* na Vercel.
 //
 // Variantes de headline prontas para teste A/B via URL (Message Match):
@@ -43,13 +43,10 @@ export const siteConfig = {
   productSubtitle:
     "Faça dinheiro lucrando com seus doces gourmet em casa através da internet.",
   bonusTitle: "5 Modelos de Copy Prontas para Anúncios de Brigadeiros Gourmet",
-  price: 47,
-  priceFormatted: "R$ 47",
+  price: 40,
+  priceFormatted: "R$ 40",
   originalAnchorPrice: "R$ 160",
   bonusAnchorPrice: "R$ 29",
-  installmentsCount: 11,
-  installmentsValue: "R$ 5,08",
-  installmentsLabel: "11x de R$ 5,08*",
   checkoutUrl: resolvedCheckoutUrl,
   isExternalCheckout: resolvedCheckoutUrl.startsWith("http"),
   metaPixelId: process.env.NEXT_PUBLIC_META_PIXEL_ID?.trim() || "",

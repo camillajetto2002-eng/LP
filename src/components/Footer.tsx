@@ -15,8 +15,7 @@ export function Footer() {
           </h2>
           <p className="mt-2.5 text-sm text-sand/85 sm:text-base">
             Garanta agora o guia completo + bônus com 5 textos prontos para
-            anúncios por {siteConfig.installmentsLabel} ou{" "}
-            {siteConfig.priceFormatted} à vista.
+            anúncios por {siteConfig.priceFormatted} (pagamento único).
           </p>
           <div className="mt-6 flex justify-center">
             <CtaButton

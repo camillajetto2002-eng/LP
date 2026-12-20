@@ -34,7 +34,7 @@ export function EditorialNoteSection() {
               <p className="mt-2 text-sm leading-relaxed text-ink sm:text-base">
                 Investir{" "}
                 <strong className="text-espresso">
-                  {siteConfig.installmentsLabel}
+                  {siteConfig.priceFormatted}
                 </strong>{" "}
                 uma única vez, configurar sua campanha em poucos minutos e
                 colocar seus brigadeiros na frente de quem mora perto de você.

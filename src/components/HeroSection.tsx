@@ -52,9 +52,9 @@ export function HeroSection() {
                   Guia Prático + 5 Textos Prontos + Plano de 30 Dias
                 </p>
                 <p className="mt-1 text-xs font-bold text-emerald-400">
-                  {siteConfig.installmentsLabel}{" "}
+                  {siteConfig.priceFormatted}{" "}
                   <span className="font-medium text-sand/80">
-                    ou {siteConfig.priceFormatted} à vista
+                    pagamento único
                   </span>
                 </p>
               </div>
@@ -68,8 +68,7 @@ export function HeroSection() {
 
               <p className="text-xs font-semibold text-caramel-light sm:text-sm">
                 <span className="hidden lg:inline">
-                  {siteConfig.installmentsLabel} ou {siteConfig.priceFormatted} à
-                  vista •{" "}
+                  {siteConfig.priceFormatted} pagamento único •{" "}
                 </span>
                 Acesso imediato no e-mail • Garantia incondicional de{" "}
                 {siteConfig.guaranteeDays} dias

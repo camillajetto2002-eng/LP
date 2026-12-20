@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   description:
     "Aprenda o passo a passo para anunciar seus brigadeiros e doces gourmet na sua cidade com fotos do celular, a partir de R$ 10/dia, e atrair pedidos todos os dias no WhatsApp.",
   openGraph: {
-    title: `${siteConfig.productTitle} (${siteConfig.installmentsLabel} ou ${siteConfig.priceFormatted} à vista)`,
+    title: `${siteConfig.productTitle} (${siteConfig.priceFormatted})`,
     description:
       "Método Vitrine Local no WhatsApp + Bônus com 5 modelos de copy prontas para anunciar seus brigadeiros gourmet na sua cidade.",
     type: "website",

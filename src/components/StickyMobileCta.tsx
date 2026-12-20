@@ -42,11 +42,11 @@ export function StickyMobileCta() {
     <div className="fixed inset-x-0 bottom-0 z-50 border-t border-caramel/35 bg-espresso/95 px-4 py-3 shadow-[0_-8px_30px_rgba(0,0,0,0.4)] backdrop-blur-md md:hidden">
       <div className="mx-auto flex max-w-lg items-center justify-between gap-3">
         <div className="min-w-0">
-          <p className="font-serif text-lg leading-tight font-bold text-cream">
-            {siteConfig.installmentsLabel}
+          <p className="font-serif text-xl leading-tight font-bold text-cream">
+            {siteConfig.priceFormatted}
           </p>
           <p className="text-[11px] font-medium text-caramel-light">
-            ou {siteConfig.priceFormatted} à vista
+            pagamento único
           </p>
         </div>
 

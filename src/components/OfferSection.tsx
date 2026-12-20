@@ -124,7 +124,7 @@ export function OfferSection() {
               </p>
             </div>
 
-            {/* Pricing Block with Installments */}
+            {/* Pricing Block */}
             <div className="mt-7 text-center">
               <p className="text-sm font-medium text-muted">
                 Valor total somado:{" "}
@@ -134,12 +134,12 @@ export function OfferSection() {
                 por apenas:
               </p>
 
-              <div className="mt-2 font-serif text-4xl font-bold tracking-tight text-espresso sm:text-5xl">
-                {siteConfig.installmentsLabel}
+              <div className="mt-2 font-serif text-5xl font-bold tracking-tight text-espresso sm:text-6xl">
+                {siteConfig.priceFormatted}
               </div>
 
               <p className="mt-1.5 text-base font-bold text-emerald-700 sm:text-lg">
-                ou {siteConfig.priceFormatted} à vista no Pix ou Cartão
+                Pagamento único no Pix ou Cartão
               </p>
 
               <p className="mt-2 text-xs font-medium text-caramel">
@@ -187,7 +187,7 @@ export function OfferSection() {
                     className="h-3.5 w-3.5 text-caramel"
                     aria-hidden="true"
                   />
-                  Cartão em até {siteConfig.installmentsCount}x
+                  Cartão de Crédito
                 </span>
                 <span className="inline-flex items-center gap-1.5">
                   <Lock
@@ -206,8 +206,8 @@ export function OfferSection() {
               </div>
 
               <p className="mt-3 text-[11px] text-muted/85">
-                *Parcelamento no cartão sujeito às taxas da plataforma de
-                pagamento. Pagamento único, sem mensalidades.
+                Pagamento único, sem mensalidades. Acesso imediato após
+                confirmação.
               </p>
             </div>
           </div>
@@ -228,8 +228,7 @@ export function OfferSection() {
                   1. Pagamento seguro
                 </p>
                 <p className="mt-0.5 text-xs leading-relaxed text-muted">
-                  Pix ou Cartão em até {siteConfig.installmentsCount}x na
-                  plataforma oficial.
+                  Pix ou Cartão na plataforma oficial.
                 </p>
               </div>
             </div>

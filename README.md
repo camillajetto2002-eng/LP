@@ -78,7 +78,7 @@ Você pode ajustar diretamente no arquivo `src/config/site.ts`:
 
 - `brandName`: nome da marca exibido no rodapé e nas páginas legais.
 - `contactEmail`: e-mail de suporte exibido no rodapé, FAQ e políticas.
-- `price`, `priceFormatted`, `installmentsCount`, `installmentsValue`, `installmentsLabel`: valores e parcelamento exibidos na oferta e na barra fixa mobile.
+- `price`, `priceFormatted`: valor exibido na oferta, calculadora e barra fixa mobile.
 - `guaranteeDays`: prazo de garantia (padrão: `7`).
 - `testimonials`: lista de depoimentos reais e autorizados. Enquanto estiver vazia (`[]`), a seção permanece oculta automaticamente. Basta adicionar objetos no formato documentado no próprio arquivo para exibi-la.
 
