@@ -3,8 +3,10 @@
 import Script from "next/script";
 import { siteConfig } from "@/config/site";
 
+const CLARITY_ID_REGEX = /^[a-zA-Z0-9]{5,32}$/;
+
 export function MicrosoftClarity() {
-  if (!siteConfig.clarityId) {
+  if (!CLARITY_ID_REGEX.test(siteConfig.clarityId)) {
     return null;
   }
 

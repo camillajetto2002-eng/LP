@@ -5,8 +5,10 @@ import { siteConfig } from "@/config/site";
 
 export { trackInitiateCheckout, trackViewContent } from "@/lib/tracking";
 
+const META_PIXEL_ID_REGEX = /^\d{5,20}$/;
+
 export function MetaPixel() {
-  if (!siteConfig.metaPixelId) {
+  if (!META_PIXEL_ID_REGEX.test(siteConfig.metaPixelId)) {
     return null;
   }
 

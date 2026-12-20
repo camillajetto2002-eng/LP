@@ -3,8 +3,10 @@
 import Script from "next/script";
 import { siteConfig } from "@/config/site";
 
+const GOOGLE_TAG_ID_REGEX = /^(G|AW|GT|DC)-[A-Z0-9-]+$/i;
+
 export function GoogleTag() {
-  if (!siteConfig.googleTagId) {
+  if (!GOOGLE_TAG_ID_REGEX.test(siteConfig.googleTagId)) {
     return null;
   }
 
