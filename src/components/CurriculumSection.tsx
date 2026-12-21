@@ -281,7 +281,7 @@ export function CurriculumSection() {
               <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-caramel/30 shadow-md">
                 <Image
                   src="/images/creative-closeup.webp"
-                  alt="Brigadeiro gourmet cortado ao meio mostrando recheio cremoso sob luz natural"
+                  alt="Brigadeiros gourmet artesanais com granulado belga sob luz natural"
                   fill
                   sizes="(max-width: 1024px) 100vw, 420px"
                   className="object-cover"

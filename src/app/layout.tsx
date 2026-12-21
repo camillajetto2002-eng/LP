@@ -43,7 +43,7 @@ export const metadata: Metadata = {
         url: "/images/creative-closeup.webp",
         width: 1000,
         height: 750,
-        alt: "Brigadeiro gourmet cortado ao meio | Método Vitrine Local no WhatsApp",
+        alt: "Brigadeiros gourmet artesanais | Método Vitrine Local no WhatsApp",
       },
     ],
   },
